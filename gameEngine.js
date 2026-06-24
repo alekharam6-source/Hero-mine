@@ -1,0 +1,1 @@
+export const reward=(lvl)=>5+lvl
